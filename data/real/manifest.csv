@@ -1,0 +1,12 @@
+﻿case_id,source,target_id,factor,level,reference,scene,gt_corners,expected_present
+angle_00_r01,real,target01,angle,0.0,data/reference/target01.png,data/real/angle/angle_00.jpg,"[[707.5, 963.9], [2116.0, 984.9], [2118.1, 2379.4], [706.3, 2387.7]]",1
+angle_15_r01,real,target01,angle,15.0,data/reference/target01.png,data/real/angle/angle_15.jpg,"[[1243.8, 1153.4], [2779.1, 1029.7], [2836.1, 2649.6], [1230.0, 2602.5]]",1
+angle_30_r01,real,target01,angle,30.0,data/reference/target01.png,data/real/angle/angle_30.jpg,"[[1201.8, 1152.2], [2709.6, 957.3], [2747.3, 2636.7], [1172.7, 2553.5]]",1
+angle_45_r01,real,target01,angle,45.0,data/reference/target01.png,data/real/angle/angle_45.jpg,"[[1398.3, 1209.0], [2953.9, 861.7], [3000.4, 2766.3], [1360.5, 2609.0]]",1
+angle_60_r01,real,target01,angle,60.0,data/reference/target01.png,data/real/angle/angle_60.jpg,"[[1248.3, 1348.9], [2431.2, 810.3], [2499.0, 2752.6], [1239.3, 2603.3]]",1
+distance_050_r01,real,target01,distance,0.5,data/reference/target01.png,data/real/distance/distance_050.jpg,,1
+distance_100_r01,real,target01,distance,1.0,data/reference/target01.png,data/real/distance/distance_100.jpg,"[[173.6, 692.1], [2767.7, 693.3], [2860.8, 3340.2], [111.7, 3375.8]]",1
+distance_150_r01,real,target01,distance,1.5,data/reference/target01.png,data/real/distance/distance_150.jpg,"[[682.4, 938.1], [2324.1, 948.1], [2339.4, 2602.6], [654.7, 2599.3]]",1
+distance_200_r01,real,target01,distance,2.0,data/reference/target01.png,data/real/distance/distance_200.jpg,"[[914.6, 1180.4], [2108.8, 1206.9], [2099.2, 2397.8], [890.9, 2384.5]]",1
+distance_300_r01,real,target01,distance,3.0,data/reference/target01.png,data/real/distance/distance_300.jpg,"[[1004.7, 1485.6], [1730.4, 1485.5], [1739.5, 2203.6], [1016.8, 2216.7]]",1
+negative_r01,real,target01,negative,0.0,data/reference/target01.png,data/real/negative/negative_01.jpg,,0

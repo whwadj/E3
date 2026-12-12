@@ -1,0 +1,17 @@
+{
+  "dataset": {
+    "reference": "data/reference/target01.png",
+    "real_manifest": "data/real/manifest.csv",
+    "synthetic_manifest": "data/synthetic/target01/manifest.csv",
+    "synthetic_output": "data/synthetic/target01",
+    "target_id": "target01"
+  },
+  "experiment": {
+    "output": "outputs/run02",
+    "repeats": 5
+  },
+  "plot": {
+    "summary": "outputs/run01/summary.csv",
+    "output": "outputs/run01/plots"
+  }
+}

@@ -1,0 +1,74 @@
+# ===================================================================
+# E3 实验仓库 .gitignore
+#
+# 提交策略：
+#   代码 / 配置 / 文档 / data 原始数据  -> 提交
+#   outputs、image_result 等可复现产物   -> 忽略
+#   缓存、虚拟环境、编辑器临时文件       -> 忽略
+# ===================================================================
+
+# ---------- Python 字节码与构建产物 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---------- 测试 / 类型检查 / 覆盖率缓存 ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# ---------- 实验输出（由 experiment.py / tools 重新生成）----------
+# outputs/run01 约 707MB，不应进入 Git 历史
+outputs/
+# image_result 约 99MB，由 tools/collect_images.py 从 outputs 重建
+image_result/
+results/
+
+# ---------- 临时文件 ----------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+
+# ---------- 编辑器 / IDE ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+.ipynb_checkpoints/
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 防止误提交大文件 ----------
+# 单个文件超过 50MB 时 Git 会给出警告，这里显式排除常见的大体积产物
+*.pth
+*.onnx
+*.h5
+*.ckpt
